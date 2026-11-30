@@ -91,4 +91,3 @@ RUN chmod 0755 /usr/local/bin/build-envoy \
 VOLUME ["/root/.cache/bazel", "/out"]
 WORKDIR /workspace/envoy
 ENTRYPOINT ["/usr/local/bin/build-envoy"]
-CMD ["pi3", "32"]
